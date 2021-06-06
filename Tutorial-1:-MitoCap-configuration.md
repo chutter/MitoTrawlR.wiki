@@ -1,9 +1,9 @@
 
-This tutorial will guide you through the processing of your raw data into assembled contigs for each of your samples. PhyloCap can be run either as a continuous SnakeMake pipeline that executes each R function and automatically allocates resources and generates job scripts from the command line. Alternatively, the functions can be run on their own in a normal R environment if you would like to construct your own pipeline or if only a few functions are needed. 
+This tutorial will guide you through the processing of your raw data into assembled contigs for each of your samples. MitoCap can be run either as a continuous SnakeMake pipeline that executes each R function and automatically allocates resources and generates job scripts from the command line. Alternatively, the functions can be run on their own in a normal R environment if you would like to construct your own pipeline or if only a few functions are needed. 
 
 ## Create configuration file
 
-The configuration file is quite simple for PhyloCap to function properly, where the following settings can be modified and customized to run the entire pipeline in a single command. An example file is included in the setup-configuration_files from the main branch ("configuration-file.txt"), and can be edited to your projects specifications. 
+The configuration file is quite simple for MitoCap to function properly, where the following settings can be modified and customized to run the entire pipeline in a single command. An example file is included in the setup-configuration_files from the main branch ("configuration-file.txt"), and can be edited to your projects specifications. 
 
 INSERT PARAMETERS
 
@@ -11,7 +11,7 @@ INSERT PARAMETERS
 
 ## Create renaming file 
 
-Often the case with multiplexed samples in sequence capture projects, you will find that the names of the reads often are not the desired final names for the sample. PhyloCap offers a function to rename and organize all your samples given a spreadsheet of the file name and desired sample name. To create the renaming file, a .csv file is needed with only two columns: "File" and "Sample". An example is included in the setup-configuration_files folder in the main branch ("file_rename.csv"). 
+Often the case with multiplexed samples in sequence capture projects, you will find that the names of the reads often are not the desired final names for the sample. MitoCap offers a function to rename and organize all your samples given a spreadsheet of the file name and desired sample name. To create the renaming file, a .csv file is needed with only two columns: "File" and "Sample". An example is included in the setup-configuration_files folder in the main branch ("file_rename.csv"). 
 
 The "File" column: the unique string that is part of the file name for the two read pairs, while excluding read and lane information. Example:
 
