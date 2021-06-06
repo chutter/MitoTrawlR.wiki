@@ -20,12 +20,14 @@ The beginning directory structure should be:
 ```
      /Project_Name
       ├──  /processed-reads
-      │       ├── Spinomantis_elegans_CRH111_READ1.fastq.gz
-      │       ├── Spinomantis_elegans_CRH111_READ2.fastq.gz
-      │       ├── Spinomantis_elegans_CRH111_READ3.fastq.gz
-      │       ├── Boophis_burgeri_CRH0481_READ1.fastq.gz
-      │       ├── Boophis_burgeri_CRH0481_READ2.fastq.gz
-      │       └── Boophis_burgeri_CRH0481_READ3.fastq.gz
+      │       ├── /Spinomantis_elegans_CRH111
+      │            ├── Spinomantis_elegans_CRH111_READ1.fastq.gz
+      │            ├── Spinomantis_elegans_CRH111_READ2.fastq.gz
+      │            └── Spinomantis_elegans_CRH111_READ3.fastq.gz
+      │       └── /Boophis_burgeri_CRH0481
+      │            ├── Boophis_burgeri_CRH0481_READ1.fastq.gz
+      │            ├── Boophis_burgeri_CRH0481_READ2.fastq.gz
+      │            └── Boophis_burgeri_CRH0481_READ3.fastq.gz
       ├── MitoCap-pipeline-script.R
       └── configuration-file.R
 ```
@@ -60,12 +62,14 @@ The directory structure prior to running the pipeline should be:
 ```
      /Project_Name
       ├──  /processed-reads
-      │       ├── Spinomantis_elegans_CRH111_READ1.fastq.gz
-      │       ├── Spinomantis_elegans_CRH111_READ2.fastq.gz
-      │       ├── Spinomantis_elegans_CRH111_READ3.fastq.gz
-      │       ├── Boophis_burgeri_CRH0481_READ1.fastq.gz
-      │       ├── Boophis_burgeri_CRH0481_READ2.fastq.gz
-      │       └── Boophis_burgeri_CRH0481_READ3.fastq.gz
+      │       ├── /Spinomantis_elegans_CRH111
+      │            ├── Spinomantis_elegans_CRH111_READ1.fastq.gz
+      │            ├── Spinomantis_elegans_CRH111_READ2.fastq.gz
+      │            └── Spinomantis_elegans_CRH111_READ3.fastq.gz
+      │       └── /Boophis_burgeri_CRH0481
+      │            ├── Boophis_burgeri_CRH0481_READ1.fastq.gz
+      │            ├── Boophis_burgeri_CRH0481_READ2.fastq.gz
+      │            └── Boophis_burgeri_CRH0481_READ3.fastq.gz
       ├── Mantella.fa
       ├── Mantella.gff
       ├── MitoCap-pipeline-script.R
