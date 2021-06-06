@@ -36,15 +36,15 @@ Alternatively, you can open "Run_PhyloCap_Pipeline.R" and run the R script funct
 
 4) The results you should expect are as follows: 
 
-MitoCap will first create a "reference" directory that contains some modified versions of the provided reference and annotation files. Once the reference is set up, the "draftContigs" directory will be populated with the first iteration of the mitochondrial genomes assembled from the peiplein. The following will be generated from these first steps: 
+MitoCap will first create a "reference" directory that contains some modified versions of the provided reference and annotation files. Once the reference is set up, the "draftContigs" directory will be populated with the first iteration of the mitochondrial genomes assembled from the pipeline. If only a seed is provided, "draftContigs" will be the only folder created. The following will be generated from these first steps: 
 
 ```
      /Project_Name
-      ├──  /reference
+      ├──  /reference ***
       │       ├── referenceTable.txt
       │       ├── refGenome.fa
       │       └── refMarkers.fa
-      ├──  /draftContigs
+      ├──  /draftContigs ***
       │       ├── Spinomantis_elegans_CRH111.fa
       │       └── Boophis_burgeri_CRH0481.fa
       ├──  /processed-reads
@@ -58,22 +58,24 @@ MitoCap will first create a "reference" directory that contains some modified ve
       ├── Mantella.gff
       ├── MitoCap-pipeline-script.R
       └── configuration-file.R
+
+*** New files
 ```
 
 If the annotation and alignment pipelines are selected in the configuration file, then the following files should be present when the whole pipeline is finished: 
 
 ```
      /Project_Name
-      ├──  /MitoGenomes
+      ├──  /MitoGenomes ***
       │       ├── /alignments[trimmed and untrimmed alignments of whole mitochondrial genomes i.e. all concatenated markers]
       │       └── /sample-genomes [finished mitochondrial genomes for each sample]
-      ├──  /Alignments
+      ├──  /Alignments ***
       │       ├── trimmed-alignments_trimming-summary.csv [summary for each alignment]
       │       ├── trimmed_alignments.log [log file]
       │       ├── /untrimmed-alignments
       │       ├── /trimmed-alignments
       │       └── /unaligned-markers
-      ├──  /Annotations
+      ├──  /Annotations ***
       │       ├── /sample-contigs [refined contigs to include those only with mitochondrial data]
       │       ├── /sample-markers [parsed out individual mitochondrial markers for each sample]
       │       └── /sample-summary [annotation summary for each sample]
@@ -95,4 +97,6 @@ If the annotation and alignment pipelines are selected in the configuration file
       ├── Mantella.gff
       ├── MitoCap-pipeline-script.R
       └── configuration-file.R
+
+*** New files
 ```
