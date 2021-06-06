@@ -33,9 +33,9 @@ The beginning directory structure should be:
 
 Next, the reads can be named in several different ways, as long as the paired-end and merged reads are indicated in the most common ways:
 
-1) paired-read 1: READ1, R1, _1_, READ-1, R-1
-2) paired-read 2: READ2, R2, _2_, READ-2, R-2
-3) merged/singleton reads: READ3, R3, _3_, READ-3, R-3, MERGE, MERGED, SINGLETONS, singletons, SINGLETON, singleton
+1) paired-read 1: READ1, R1, READ-1, R-1
+2) paired-read 2: READ2, R2, READ-2, R-2
+3) merged/singleton reads: READ3, R3, READ-3, R-3, MERGE, MERGED, SINGLETONS, singletons, SINGLETON, singleton
 
 *** NOTE: It is important that the read indicators above are not also used within a sample name, such as a museum voucher. 
 
