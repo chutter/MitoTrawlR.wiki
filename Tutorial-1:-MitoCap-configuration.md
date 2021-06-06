@@ -40,10 +40,39 @@ Next, the reads can be named in several different ways, as long as the paired-en
 *** NOTE: It is important that the read indicators above are not also used within a sample name, such as a museum voucher. 
 
 
-## Directory structure
+## Mitochondrial reference and annotation
+
+MitoCap requires a reference to extract mitochondrial genome reads from the processed reads. Generally, MitoCap will work well with divergent references, so for example one single frog mitochondrial genome would work for all of frogs. More specific references can be used for smaller clade studies, as this can help in cases where there are not many mitochondrial reads sequenced as by-catch. MitoCap can utilize two different reference types: 
+
+1) Annotated mitochondrial genome: A complete mitochondrial contig with an associated annotation file (supported formats: GFF, GenBank, table). 
+
+2) Mitochondrial fragment: any mitochondrial fragment from barcode markers (16S, CO1) can be used as a starting seed where full mitochondrial genomes can be built from this starting fragment. This is useful for when no annotation or mitochondrial genomes are available. However, the disadvantage here is that no annotation information is available and thus the genomes will not be annotated. 
 
 
+The annotation file included with 1) above should be a GFF file and a fasta file downloaded from GenBank. Alternatively, a table can be created that contains the relevant annotation information. In addition, the GenBank file format is supported and can be downloaded from GenBank by finding a mitochondrial genome and downloading the full GenBank file, which includes the sequence data. This method is the least reliable as GenBank has no standard format for mitochondrial genomes, where some may contain the correct annotations and others may not label the features at all. This method is not recommended. 
 
 
+ To download the GFF and fasta files, find your mitochondrial genome on GenBank and click "Send to" in the top right, click "Complete Record" radio button and under the "Format" dropdown menu download the GFF3 format and then the fasta format files (with the "Create File" button). When downloaded, rename to "sample-name.fa" for the fasta file and "sample-name.gff" for the GFF3 file. 
+
+
+The directory structure prior to running the pipeline should be: 
+
+```
+     /Project_Name
+      ├──  /processed-reads
+      │       ├── Spinomantis_elegans_CRH111_READ1.fastq.gz
+      │       ├── Spinomantis_elegans_CRH111_READ2.fastq.gz
+      │       ├── Spinomantis_elegans_CRH111_READ3.fastq.gz
+      │       ├── Boophis_burgeri_CRH0481_READ1.fastq.gz
+      │       ├── Boophis_burgeri_CRH0481_READ2.fastq.gz
+      │       └── Boophis_burgeri_CRH0481_READ3.fastq.gz
+      ├── Mantella.fa
+      ├── Mantella.gff
+      ├── MitoCap-pipeline-script.R
+      └── configuration-file.R
+```
+
+
+Finally, configuration should be complete and you can continue on to the next tutorial for running the pipeline and the outputs you expect. 
 
 
