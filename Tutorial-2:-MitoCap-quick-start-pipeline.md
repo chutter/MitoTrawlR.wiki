@@ -63,7 +63,8 @@ If the annotation and alignment pipelines are selected in the configuration file
 ```
      /Project_Name
       ├──  /MitoGenomes ***
-      │       ├── /alignments[trimmed and untrimmed alignments of whole mitochondrial genomes i.e. all concatenated markers]
+      │       ├── /alignments[trimmed and untrimmed alignments of whole mitochondrial genomes]
+      │       ├── /annotations[annotation tables for each sample's mitochondrial genomes]
       │       └── /sample-genomes [finished mitochondrial genomes for each sample]
       ├──  /Alignments ***
       │       ├── trimmed-alignments_trimming-summary.csv [summary for each alignment]
@@ -90,3 +91,5 @@ If the annotation and alignment pipelines are selected in the configuration file
 
 *** New files
 ```
+
+When the annotation and alignment pipeline is completed properly, the important final files to use for analyses are in the "MitoGenomes" folder. Here, you will find the mitochondrial genome alignments of samples, which are the individual marker alignments concatenated together (because rearrangements would make it not possible to have 1:1 alignments). There may be some information loss from unalignable regions or samples discarded for being too short. The "sample-genomes" folder contains the refined and best mitochondrial genome reference for each sample, after processing and ensuring any fragments are joined together (with Ns). These can be submitted to GenBank alongside the features tables in the "annotations" folder. 
