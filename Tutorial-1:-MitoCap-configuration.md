@@ -6,7 +6,7 @@ This tutorial will guide you through setting up the configuration file and runni
 The configuration file is needed for MitoCap to function properly, where the following settings can be modified and customized to run the entire pipeline in a single command. An example file is included in the setup-configuration_files from the main branch ("configuration-file.R") with the default settings already applied and should work well as-is in most cases. Otherwise, other preferences can be modified to your projects specifications. 
 
 
-The most important parameters to set in the configuration file are the files paths and directories in the first block. 
+The most important parameters to set in the configuration file are the files paths and directories as well as the program paths. 
 
 ```r
 
