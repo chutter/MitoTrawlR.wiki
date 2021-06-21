@@ -3,10 +3,48 @@ This tutorial will guide you through setting up the configuration file and runni
 
 ## Create configuration file
 
-The configuration file is quite simple for MitoCap to function properly, where the following settings can be modified and customized to run the entire pipeline in a single command. An example file is included in the setup-configuration_files from the main branch ("configuration-file.R"), and can be edited to your projects specifications. 
+The configuration file is needed for MitoCap to function properly, where the following settings can be modified and customized to run the entire pipeline in a single command. An example file is included in the setup-configuration_files from the main branch ("configuration-file.R") with the default settings already applied and should work well as-is in most cases. Otherwise, other preferences can be modified to your projects specifications. 
 
-INSERT PARAMETERS
 
+The most important parameters to set in the configuration file are the files paths and directories in the first block. 
+
+```r
+
+#Directories and input files
+#########################
+# *** Full paths should be used whenever possible
+#The main working directory
+work.dir = "/project/directory"
+#The name for the processed reads folder
+read.dir = "processed-reads"
+#The name for the dataset
+dataset.name = "dataset-name"
+
+#Reference configuration
+#########################
+#Provide a fasta file to a single sequence for the mitochondrial genome
+reference.fasta = "Mus_mus.fa"
+#provide a table or GFF file annotating the features (genes, tRNAs, etc) for reference.fasta
+#GFF file can be downloaded directly from GenBank
+annotation.file = "Mus_mus.gff"
+#Only GFF available for now
+annotation.type = "gff"
+
+#Global settings
+#########################
+#number of threads
+threads = 8
+#Amount of memory to allocate in GB
+memory = 16
+#Whether to overwrite previous runs
+overwrite = FALSE
+#Resume from previous runs (does not overwrite)
+resume = TRUE
+#Print verbose output for each function set to FALSE
+quiet = TRUE
+
+
+```
 
 
 ## Setting up processed reads
