@@ -14,9 +14,9 @@ The most important parameters to set in the configuration file are the files pat
 #########################
 # *** Full paths should be used whenever possible
 #The main working directory
-work.dir = "/project/directory"
+working.directory = "/project/directory"
 #The name for the processed reads folder
-read.dir = "processed-reads"
+read.directory = "processed-reads"
 #The name for the dataset
 dataset.name = "dataset-name"
 
@@ -38,8 +38,6 @@ threads = 8
 memory = 16
 #Whether to overwrite previous runs
 overwrite = FALSE
-#Resume from previous runs (does not overwrite)
-resume = TRUE
 #Print verbose output for each function set to FALSE
 quiet = TRUE
 
@@ -49,7 +47,7 @@ quiet = TRUE
 
 ## Setting up processed reads
 
-Processed reads (adaptor contamination, merge paired end reads, etc) should be used instead of the raw reads. Raw reads can be processed yourself, through another pipeline, or the the PhyloCap R package https://github.com/chutter/PhyloCap
+Processed reads (reads with adaptor contamination removed, merge paired end reads, etc) should be used instead of the raw reads. Raw reads can be processed yourself, through another pipeline, or the the PhyloCap R package https://github.com/chutter/PhyloCap using workflow-1_preprocess-assembly, setting de novo assembly to FALSE for this workflow. 
 
 The processed reads need to be stored in a single directory, where the sub-directories are named for the sample name. 
 
@@ -77,7 +75,7 @@ Next, the reads can be named in several different ways, as long as the paired-en
 2) paired-read 2: READ2, R2, READ-2, R-2
 3) merged/singleton reads: READ3, R3, READ-3, R-3, MERGE, MERGED, SINGLETONS, singletons, SINGLETON, singleton
 
-*** NOTE: It is important that the read indicators above are not also used within a sample name, such as a museum voucher. 
+*** NOTE: It is important that the read indicators above are not also used within a sample name, such as a museum voucher. READ1, READ2, READ3 are the default and easiest to work with. 
 
 
 ## Mitochondrial reference and annotation
