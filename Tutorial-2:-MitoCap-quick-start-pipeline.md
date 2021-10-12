@@ -27,7 +27,7 @@ After MitoCap and its dependencies are install and everything has been configure
 
 conda activate MitoCap
 
-Rscript MitoCap-pipeline-script.R
+Rscript MitoCap-mitoGenome-pipeline.R
 ```
 
 Alternatively, you can open "Run_PhyloCap_Pipeline.R" and run the R script function-by-function in your favorite R IDE (e.g. stock R, RStudio). MitoCap will usually function well on a decently powered laptop (4 CPU cores with 4 GB memory; ~25 minutes a sample) and can be sped up using a workstation or cluster. 
